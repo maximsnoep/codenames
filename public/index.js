@@ -752,6 +752,7 @@ socket.on("wordlistUpdate", (data) => {
 				"colors",
 				"german2",
 				"halloween",
+				"christmas",
 				"geometry",
 				"na’vi",
 				"theroom",
